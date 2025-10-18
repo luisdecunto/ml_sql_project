@@ -1,0 +1,5 @@
+experiment_id,model_name,accuracy,training_time,parameters
+1,LogisticRegression,0.85,120,{'C':1.0}
+2,RandomForest,0.9,300,{'n_estimators':100}
+3,LogisticRegression,0.82,110,{'C':0.5}
+4,SVM,0.88,200,{'kernel':'rbf'}
